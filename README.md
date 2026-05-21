@@ -1,8 +1,6 @@
 <div align="center">
   <h1>Hey, I'm Priyom 👋</h1>
-  
   <h3>Physiotherapy Student × AI Builder</h3>
-  
   <p>Creating smart healthcare tools from Sylhet, Bangladesh 🇧🇩</p>
 
   <a href="https://x.com/PhysioPriyom">
@@ -18,7 +16,7 @@
 
 ### 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-<!-- Add more badges as you learn (TensorFlow, PyTorch, etc.) -->
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ### 📊 My GitHub Stats
 ![Priyom's GitHub Stats](https://github-readme-stats.vercel.app/api?username=PhysioPriyom&show_icons=true&theme=radical)
